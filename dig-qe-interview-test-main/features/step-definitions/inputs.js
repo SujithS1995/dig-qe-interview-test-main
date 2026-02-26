@@ -1,4 +1,4 @@
-import { When, Then } from "@cucumber/cucumber";
+import { When, Then } from "@wdio/cucumber-framework";
 import { expect } from "@wdio/globals";
 import inputsPage from "../pageobjects/inputs.page.js";
 
