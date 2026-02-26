@@ -1,4 +1,4 @@
-class DropdownPage {
+class InputsPage {
   get elements() {
     return {
       header: () => $("h3"),
@@ -11,4 +11,4 @@ class DropdownPage {
   }
 }
 
-export default new DropdownPage();
+export default new InputsPage();
